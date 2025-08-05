@@ -1,128 +1,94 @@
-übody {
+body {
     font-family: 'Poppins', sans-serif;
     margin: 0;
-    background-color: #f8f9fa;
+    background: #f5f7fa;
     color: #333;
 }
-
-/* Header */
-header {
-    background: linear-gradient(90deg, #0d6efd, #0a58ca);
+.hero {
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
     color: white;
-    padding: 40px 0;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 50px 20px;
 }
-header h1 {
-    font-size: 2.5em;
-    margin-bottom: 5px;
+.hero .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
 }
-header p {
-    font-size: 1.2em;
-    opacity: 0.9;
-}
-header nav {
-    margin-top: 15px;
-}
-header nav a {
+.hero nav a {
     color: white;
-    margin: 0 15px;
+    margin: 0 10px;
     text-decoration: none;
     font-weight: 500;
-    padding: 5px 10px;
-    transition: background 0.3s, color 0.3s;
-    border-radius: 5px;
 }
-header nav a:hover {
-    background: white;
-    color: #0d6efd;
+.hero nav a:hover {
+    text-decoration: underline;
 }
-
-/* Sections */
-section {
-    padding: 50px 20px;
+.card {
     background: white;
-    margin: 20px auto;
-    border-radius: 12px;
     max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.05);
 }
-section h2 {
-    text-align: center;
-    margin-bottom: 30px;
-    color: #0d6efd;
-}
-
-/* Skills */
-.skills-grid {
+.about-content {
     display: flex;
     gap: 20px;
+    align-items: center;
     flex-wrap: wrap;
-    justify-content: center;
+}
+.about-content img {
+    width: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    text-align: center;
 }
 .skill-card {
-    background: #ffffff;
-    padding: 20px;
+    background: #f8f9fa;
+    padding: 15px;
     border-radius: 10px;
-    flex: 1 1 calc(50% - 20px);
-    text-align: center;
-    font-weight: 500;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease;
+}
+.skill-card img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
 }
 .skill-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
 }
-
-/* Contact Form */
 form input, form textarea, form button {
-    display: block;
     width: 100%;
     margin-top: 10px;
-    padding: 12px;
-    border: 1px solid #ccc;
+    padding: 10px;
     border-radius: 8px;
-    font-family: inherit;
-}
-form textarea {
-    resize: vertical;
-    min-height: 120px;
+    border: 1px solid #ccc;
 }
 form button {
-    background-color: #0d6efd;
+    background: #0d6efd;
     color: white;
     border: none;
     cursor: pointer;
-    font-size: 1em;
-    transition: background 0.3s;
 }
-form button:hover {
-    background-color: #0a58ca;
-}
-
-/* Chatbot Button */
 #chatbot-button {
     position: fixed;
     bottom: 20px;
     right: 20px;
-    background: linear-gradient(90deg, #0d6efd, #0a58ca);
+    background: #0d6efd;
     color: white;
     padding: 15px;
     border-radius: 50%;
     cursor: pointer;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
     font-size: 1.5em;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: transform 0.3s;
 }
-#chatbot-button:hover {
-    transform: scale(1.1);
-}
-
-/* Chatbot Window */
 #chatbot-window {
     position: fixed;
     bottom: 80px;
@@ -134,13 +100,12 @@ form button:hover {
     box-shadow: 0 8px 20px rgba(0,0,0,0.15);
     display: flex;
     flex-direction: column;
-    overflow: hidden;
 }
 .hidden {
     display: none;
 }
 #chat-header {
-    background: linear-gradient(90deg, #0d6efd, #0a58ca);
+    background: #0d6efd;
     color: white;
     padding: 12px;
     display: flex;
@@ -182,8 +147,4 @@ form button:hover {
     padding: 0 12px;
     margin-left: 8px;
     cursor: pointer;
-    transition: background 0.3s;
-}
-#chat-input button:hover {
-    background: #0a58ca;
 }
